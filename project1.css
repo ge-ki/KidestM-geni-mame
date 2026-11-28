@@ -1,0 +1,99 @@
+.project-demo {
+    max-width: 60rem;
+    margin: 2rem auto;
+    padding-inline: 1rem;
+}
+
+.project-demo__video {
+    display: block;
+    width: 70%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 12px;
+    margin-left: 130px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+#garage-title {
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 10px;
+}
+.p1{
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 13px;
+    font-weight: 40;
+    margin-bottom: 10px;
+    line-height: 1.5;
+
+}
+
+/*media query for mobile*/
+.project-demo {
+    overflow-x: clip;
+}
+
+@media (max-width: 768px) {
+    .project-demo {
+        margin: 1.5rem auto;
+        padding-inline: 1rem;
+    }
+
+    .project-demo__video {
+        display: block;
+        width: 80%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border: 0;
+        border-radius: 10px;
+        margin-left: 30px;
+    margin-top: 60px;
+    margin-bottom: 30px;
+    }
+
+    #garage-title {
+   font-family: "DM Serif Display", Georgia, serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 10px;
+            line-height: 1.2;
+    }
+    .p1{
+    font-family: "DM Serif Display", Georgia, serif;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+    .project-demo > p {
+        line-height: 1.65;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .project-demo__video,
+    .project-demo__video + p {
+        --slide-from: -1.5rem;
+        animation: project-demo-enter 700ms ease-out both;
+    }
+
+    .project-demo > #garage-title,
+    .project-demo > #garage-title ~ p {
+        --slide-from: 1.5rem;
+        animation: project-demo-enter 700ms ease-out 150ms both;
+    }
+}
+
+@keyframes project-demo-enter {
+    from {
+        opacity: 0;
+        transform: translateX(var(--slide-from));
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
