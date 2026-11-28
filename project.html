@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project</title>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+      <link rel="stylesheet" href="Portifolio.css">
+    <link rel="stylesheet" href="contactus.css">
+        <link rel="stylesheet" href="aboutme.css">
+                <link rel="stylesheet" href="project.css">
+
+
+</head>
+<body>
+    <header>
+         <button class="menu-toggle" type="button"
+            aria-label="Menu" aria-expanded="false" aria-controls="main-menu">
+        <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav id="main-menu" aria-label="Main navigation">
+        <ul class="ul1">
+            <li class="li2"><a href="index.html">Home</a></li>
+<li class="li2"><a href="aboutme.html">About</a></li>
+            <li class="li4"><a href="project.html" aria-current="page">Projects</a></li>
+<li class="li5"><a href="contactus.html" >Contact</a></li>     
+   </ul>
+    </nav>
+    </header>
+<h2 class="h2project">Projects</h2>
+<section id="projects" class="project-list" aria-label="Projects">
+  <article class="project-row">
+    <img
+      class="project-image"
+      src="Images/garage managment system home.png"
+      alt="Preview of the Photo Gallery website"
+    >
+
+    <a class="project-link" href="project1.html">
+      <div>
+        <h3>Garage Management System Website</h3>
+        <p>Full-Stack Developer</p>
+      </div>
+      <span class="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </article>
+
+  <article class="project-row">
+    <img
+      class="project-image"
+      src="Images/gym mamagmemnet home.png"
+      alt="Preview of the car wash website"
+    >
+
+    <a class="project-link" href="gym.html">
+      <div>
+        <h3>Gym Management System Website</h3>
+        <p>Full-Stack Developer</p>
+      </div>
+      <span class="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </article>
+
+  <article class="project-row">
+    <img
+      class="project-image"
+      src="Images/makeupimages.jpg"
+      alt="Preview of the car wash website"
+    >
+
+    <a class="project-link" href="beauty.html">
+      <div>
+        <h3>Beauty Products Website</h3>
+        <p>FRONTEND DEVELOPER</p>
+      </div>
+      <span class="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </article>
+
+   <article class="project-row">
+    <img
+      class="project-image"
+      src="Images/coffeedownload.jpg"
+      alt="Preview of the car wash website"
+    >
+
+    <a class="project-link" href="coffee.html">
+      <div>
+        <h3>Coffee Shop website</h3>
+        <p>FRONTEND Developer</p>
+      </div>
+      <span class="project-arrow" aria-hidden="true">→</span>
+    </a>
+  </article>
+</section>
+
+<footer>
+<ul class="ulf1">
+    <li class="ulf13"><a href="aboutme.html">About</a></li>
+    <li class="ulf15"><a href="project.html">Projects</a></li>
+    <li class="ulf16"><a href="contactus.html">Contact</a></li>
+</ul>
+</footer>
+
+<script>
+  const projectObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  });
+
+  document.querySelectorAll(".project-row").forEach((row) => {
+    projectObserver.observe(row);
+  });
+  document.querySelectorAll(".h2project, .project-row").forEach((element) => {
+  projectObserver.observe(element);
+});
+</script>
+
+<script>
+    const menuButton = document.querySelector(".menu-toggle");
+
+    menuButton.addEventListener("click", () => {
+        const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isOpen));
+    });
+</script>
+</body>
+</html>
