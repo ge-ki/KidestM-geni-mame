@@ -1,0 +1,159 @@
+
+body.contact-page {
+  background-color: #f2e9e4;
+}
+.portfolio-contact{
+    margin-top: 130px;
+    margin-bottom: 170px;
+}
+.contact-page .portfolio-contact {
+  background-color: transparent;
+  color: #1d1916;
+  padding: clamp(3rem, 7vw, 6rem) 1.5rem;
+  margin-top: -18px;
+}
+
+.portfolio-contact__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  max-width: 68rem;
+  margin-inline: auto;
+  margin-left: 150px;
+  margin-right: 90px;
+}
+
+.portfolio-contact__intro h2 {
+  margin: 0 0 1rem;
+  font-family: Georgia, serif;
+  font-size: clamp(1.0rem, 3.2vw, 2.0rem);
+  font-weight: 200;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.portfolio-contact__intro p {
+  max-width: 55ch;
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.portfolio-contact__details {
+  border-inline-start: 4px solid currentColor;
+  padding-inline-start: clamp(1.75rem, 4vw, 3.5rem);
+}
+
+.portfolio-contact__details h3 {
+  margin: 0 0 2rem;
+  font-size: clamp(1.75rem, 3.2vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.portfolio-contact__links {
+  display: grid;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portfolio-contact__links li {
+  margin: 0;
+}
+
+.portfolio-contact__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  color: inherit;
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.portfolio-contact__links i {
+  width: 2.5rem;
+  color: #1d1916;
+  font-size: 2rem;
+  text-align: center;
+}
+
+.portfolio-contact__links a[href^="https://"] span {
+  color: #984419;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.portfolio-contact__links a:hover span,
+.portfolio-contact__links a:focus-visible span {
+  color: #984419;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 700px) {
+  .portfolio-contact__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .portfolio-contact__details {
+    border-inline-start: 0;
+    border-block-start: 3px solid currentColor;
+    padding-inline-start: 0;
+    padding-block-start: 1.75rem;
+  }
+}
+.portfolio-contact__details h3.hh3 {
+  font-size: 1.5rem; /* About 24px */
+}
+.portfolio-contact__links a[href^="https://"] span {
+  font-size: 0.875rem; /* About 14px */
+  color: #000;
+  overflow-wrap: anywhere;
+}
+/*animation*/
+.portfolio-contact {
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .portfolio-contact__intro {
+    --contact-start-x: calc(0px - min(15vw, 10rem));
+    animation: contact-slide-in 900ms ease-out both;
+  }
+
+  .portfolio-contact__details {
+    --contact-start-x: min(15vw, 10rem);
+    animation: contact-slide-in 900ms ease-out 150ms both;
+  }
+}
+
+@keyframes contact-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--contact-start-x));
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.portfolio-contact__links a.contact-phone span {
+  color: #000;
+  font-size: 0.875rem;
+}
+/*media query for contact us*/
+@media (max-width: 700px) {
+    .portfolio-contact {
+        margin-block: 2rem 3rem;
+    }
+
+    .portfolio-contact__inner {
+        margin-inline: 0;
+        padding-inline: 1rem;
+    }
+}

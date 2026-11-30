@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+>
+      <link rel="stylesheet" href="Portifolio.css">
+    <link rel="stylesheet" href="contactus.css">
+        <link rel="stylesheet" href="aboutme.css">
+
+</head>
+<body>
+     <header>
+          <button class="menu-toggle" type="button"
+            aria-label="Menu" aria-expanded="false" aria-controls="main-menu">
+        <span aria-hidden="true">☰</span>
+    </button>
+
+    <nav id="main-menu" aria-label="Main navigation">
+        <ul class="ul1">
+            <li class="li2"><a href="index.html">Home</a></li>
+<li class="li2"><a href="aboutme.html">About</a></li>
+            <li class="li4"><a href="project.html">Projects</a></li>
+<li class="li5"><a href="contactus.html" aria-current="page">Contact</a></li>   
+     </ul>
+    </nav>
+    </header>
+
+<section class="portfolio-contact" aria-labelledby="portfolio-role">
+  <div class="portfolio-contact__inner">
+    <div class="portfolio-contact__intro">
+      <h2 id="portfolio-role">Full-Stack Web Developer</h2>
+      <p>
+        I’m Kidest Mohammed, a full-stack developer with a focus on
+        front-end & backend  development. I build interfaces with HTML, CSS,
+        JavaScript, and React, and develop the backend with Laravel
+        and MySQL.
+      </p>
+    </div>
+
+   <div class="portfolio-contact__details">
+       <h3 class="hh3">Let’s work together</h3>
+
+      <ul class="portfolio-contact__links">
+        <li>
+  <a class="contact-phone" href="tel:+251900000000">
+    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    <span>+251-934-75-7831</span>
+  </a>
+</li>
+     <li>
+    <a href="https://www.instagram.com/kidest_mohammed_web_developer/">
+        <i class="fa-brands fa-instagram" role="img" aria-label="Instagram"></i>
+        <span>KM Web App</span>
+    </a>
+</li>
+<li>
+  <a href="https://www.linkedin.com/in/your-profile/">
+    <i class="fa-brands fa-linkedin" role="img" aria-label="LinkedIn"></i>
+    <span>Kidest Mohammed</span>
+  </a>
+</li>
+
+<li>
+  <a href="https://github.com/yourusername">
+    <i class="fa-brands fa-github" role="img" aria-label="GitHub"></i>
+    <span>ge-ki</span>
+  </a>
+</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+   <footer>
+<ul class="ulf1">
+    <li class="ulf13"><a href="aboutme.html">About</a></li>
+    <li class="ulf15"><a href="project.html">Projects</a></li>
+    <li class="ulf16"><a href="contactus.html">Contact</a></li>
+</ul>
+</footer>
+
+<script>
+    const menuButton = document.querySelector(".menu-toggle");
+
+    menuButton.addEventListener("click", () => {
+        const isOpen = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!isOpen));
+    });
+</script>
+</body>
+</html>
