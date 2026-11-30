@@ -91,6 +91,14 @@
         opacity: 0;
         transform: translateX(var(--slide-from));
     }
+    .project-demo__video {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    display: block;
+    background: black;
+    border: none;
+    border-radius: 10px;
+}
 
     to {
         opacity: 1;
